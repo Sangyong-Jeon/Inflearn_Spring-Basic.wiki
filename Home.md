@@ -1,1 +1,4 @@
-Welcome to the Inflearn_Spring-Basic wiki!
+### 객체 지향 설계와 스프링
+- [이야기 - 자바 진영의 추운 겨울과 스프링의 탄생](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/스프링의-탄생)
+- [스프링이란?](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/스프링이란%3F)
+- [좋은 객체 지향 프로그래밍이란?](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/좋은-객체-지향-프로그래밍이란%3F)
