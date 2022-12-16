@@ -3,3 +3,4 @@
 - [스프링이란?](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/스프링이란%3F)
 - [좋은 객체 지향 프로그래밍이란?](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/좋은-객체-지향-프로그래밍이란%3F)
 - [좋은 객체 지향 설계의 5가지 원칙(SOLID)](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/좋은-객체-지향-설계의-5가지-원칙(SOLID))
+- [객체 지향 설계와 스프링](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/객체-지향-설계와-스프링)
