@@ -6,4 +6,4 @@
 - [객체 지향 설계와 스프링](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/객체-지향-설계와-스프링)
 
 ### 스프링 컨테이너와 스프링 빈
-- [스프링 컨테이너와 스프링 빈](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/스프링-컨테이너와-스프링-빈)
+- [BeanFactory와 ApplicationContext](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/BeanFactory와-ApplicationContext)
