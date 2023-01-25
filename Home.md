@@ -7,3 +7,4 @@
 
 ### 스프링 컨테이너와 스프링 빈
 - [BeanFactory와 ApplicationContext](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/BeanFactory와-ApplicationContext)
+- [다양한 설정 형식 지원 - 자바 코드,XML](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/다양한-설정-형식-지원-자바코드,XML)
