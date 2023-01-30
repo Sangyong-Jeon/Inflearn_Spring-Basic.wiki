@@ -11,3 +11,4 @@
 - [스프링 빈 설정 메타 정보 - BeanDefinition](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/스프링-빈-설정-메타-정보-_-BeanDefinition)
 - [웹 애플리케이션과 싱글톤](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/웹-애플리케이션과-싱글톤)
 - [@Configuration과 싱글톤](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/@Configuration과-싱글톤)
+- [컴포넌트 스캔과 의존관계 자동 주입 시작하기](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/컴포넌트-스캔과-의존관계-자동-주입-시작하기)
