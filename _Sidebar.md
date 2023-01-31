@@ -13,3 +13,4 @@
 - [@Configuration과 싱글톤](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/@Configuration과-싱글톤)
 - [컴포넌트 스캔과 의존관계 자동 주입 시작하기](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/컴포넌트-스캔과-의존관계-자동-주입-시작하기)
 - [탐색 위치와 기본 스캔 대상](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/탐색-위치와-기본-스캔-대상)
+- [다양한 의존관계 주입 방법](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/다양한-의존관계-주입-방법)
