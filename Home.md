@@ -22,3 +22,4 @@
 - [다양한 의존관계 주입 방법](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/다양한-의존관계-주입-방법)
 - [생성자 주입을 선택해라!](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/생성자-주입을-선택해라!)
 - [롬복과 최신 트랜드](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/롬복과-최신-트랜드)
+- [조회 빈이 2개 이상일 때](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/조회-빈이-2개-이상일-때)
