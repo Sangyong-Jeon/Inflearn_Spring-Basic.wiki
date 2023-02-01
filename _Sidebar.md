@@ -9,9 +9,16 @@
 - [BeanFactory와 ApplicationContext](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/BeanFactory와-ApplicationContext)
 - [다양한 설정 형식 지원 - 자바 코드,XML](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/다양한-설정-형식-지원-_-자바코드,XML)
 - [스프링 빈 설정 메타 정보 - BeanDefinition](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/스프링-빈-설정-메타-정보-_-BeanDefinition)
+
+### 싱글톤 컨테이너
 - [웹 애플리케이션과 싱글톤](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/웹-애플리케이션과-싱글톤)
 - [@Configuration과 싱글톤](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/@Configuration과-싱글톤)
+
+### 컴포넌트 스캔
 - [컴포넌트 스캔과 의존관계 자동 주입 시작하기](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/컴포넌트-스캔과-의존관계-자동-주입-시작하기)
 - [탐색 위치와 기본 스캔 대상](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/탐색-위치와-기본-스캔-대상)
+
+### 의존관계 자동 주입
 - [다양한 의존관계 주입 방법](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/다양한-의존관계-주입-방법)
 - [생성자 주입을 선택해라!](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/생성자-주입을-선택해라!)
+- [롬복과 최신 트랜드](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/롬복과-최신-트랜드)
