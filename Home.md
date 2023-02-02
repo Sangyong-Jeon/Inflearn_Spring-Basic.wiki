@@ -24,3 +24,6 @@
 - [롬복과 최신 트랜드](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/롬복과-최신-트랜드)
 - [조회 빈이 2개 이상일 때](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/조회-빈이-2개-이상일-때)
 - [자동, 수동의 올바른 실무 운영 기준](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/자동,-수동의-올바른-실무-운영-기준)
+
+### 빈 생명주기 콜백
+- [빈 생명주기 콜백 시작](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/빈-생명주기-콜백-시작)
