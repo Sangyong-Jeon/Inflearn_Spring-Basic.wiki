@@ -27,3 +27,4 @@
 
 ### 빈 생명주기 콜백
 - [빈 생명주기 콜백 시작](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/빈-생명주기-콜백-시작)
+- [빈 생명주기 콜백을 지원하는 3가지 방법](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/빈-생명주기-콜백을-지원-방법-3가지)
