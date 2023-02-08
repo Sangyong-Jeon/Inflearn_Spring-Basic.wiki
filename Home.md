@@ -31,3 +31,4 @@
 
 ### 빈 스코프
 - [빈 스코프란?](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/빈스코프란%3F)
+- [프로토타입 스코프](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/프로토타입-스코프)
