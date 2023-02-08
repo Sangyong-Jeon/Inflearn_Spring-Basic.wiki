@@ -33,3 +33,4 @@
 - [빈 스코프란?](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/빈스코프란%3F)
 - [프로토타입 스코프](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/프로토타입-스코프)
 - [프로토타입 스코프 - 싱글톤 빈과 함께 사용시 문제점과 해결방법](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/프로토타입-스코프---싱글톤-빈과-함께-사용시-문제점)
+- [웹 스코프와 Provider, 프록시](https://github.com/Sangyong-Jeon/Inflearn_Spring-Basic/wiki/웹-스코프)
